@@ -1,0 +1,31 @@
+Order_ID,Order_Date,Warehouse,Product_Category,Quantity,Inventory_Level,Order_Value,Shipping_Mode,Distance_km,Expected_Delivery_Days,Delivery_Time_Days,Delivery_Status,Transportation_Cost
+ORD001,2026-01-05,Mumbai,Electronics,12,85,54000,Express,18,2,2,On Time,850
+ORD002,2026-01-06,Pune,Clothing,25,140,37500,Standard,42,4,5,Late,1100
+ORD003,2026-01-07,Mumbai,Home Appliances,8,65,48000,Express,25,2,2,On Time,950
+ORD004,2026-01-08,Nashik,Electronics,15,92,67500,Standard,165,5,6,Late,2400
+ORD005,2026-01-09,Pune,Food,40,210,28000,Standard,38,4,4,On Time,1050
+ORD006,2026-01-10,Mumbai,Clothing,30,175,45000,Express,20,2,1,Early,900
+ORD007,2026-01-11,Nashik,Food,55,260,38500,Standard,172,5,5,On Time,2600
+ORD008,2026-01-12,Pune,Electronics,10,70,52000,Express,48,2,3,Late,1250
+ORD009,2026-01-13,Mumbai,Food,65,300,45500,Standard,15,3,3,On Time,780
+ORD010,2026-01-14,Nashik,Clothing,22,125,33000,Standard,158,5,7,Late,2300
+ORD011,2026-01-15,Pune,Home Appliances,7,58,42000,Express,45,2,2,On Time,1150
+ORD012,2026-01-16,Mumbai,Electronics,18,110,81000,Express,22,2,2,On Time,980
+ORD013,2026-01-17,Nashik,Food,48,190,33600,Standard,180,5,6,Late,2700
+ORD014,2026-01-18,Pune,Clothing,35,155,52500,Standard,52,4,4,On Time,1300
+ORD015,2026-01-19,Mumbai,Home Appliances,9,72,49500,Express,17,2,1,Early,820
+ORD016,2026-01-20,Nashik,Electronics,14,88,63000,Standard,168,5,5,On Time,2500
+ORD017,2026-01-21,Pune,Food,60,240,42000,Standard,40,4,5,Late,1150
+ORD018,2026-01-22,Mumbai,Clothing,28,160,42000,Express,19,2,2,On Time,870
+ORD019,2026-01-23,Nashik,Home Appliances,11,75,60500,Standard,175,5,6,Late,2650
+ORD020,2026-01-24,Pune,Electronics,16,95,72000,Express,46,2,2,On Time,1180
+ORD021,2026-01-25,Mumbai,Food,50,280,35000,Standard,16,3,3,On Time,800
+ORD022,2026-01-26,Nashik,Clothing,27,135,40500,Standard,160,5,6,Late,2350
+ORD023,2026-01-27,Pune,Home Appliances,6,62,36000,Express,50,2,2,On Time,1200
+ORD024,2026-01-28,Mumbai,Electronics,20,120,90000,Express,21,2,2,On Time,920
+ORD025,2026-01-29,Nashik,Food,45,225,31500,Standard,185,5,7,Late,2800
+ORD026,2026-01-30,Pune,Clothing,32,145,48000,Standard,44,4,4,On Time,1080
+ORD027,2026-01-31,Mumbai,Home Appliances,10,80,55000,Express,24,2,2,On Time,940
+ORD028,2026-02-01,Nashik,Electronics,13,82,58500,Standard,170,5,5,On Time,2550
+ORD029,2026-02-02,Pune,Food,52,205,36400,Standard,47,4,5,Late,1220
+ORD030,2026-02-03,Mumbai,Clothing,26,150,39000,Express,18,2,1,Early,840
